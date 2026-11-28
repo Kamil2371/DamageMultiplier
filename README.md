@@ -1,44 +1,48 @@
 # Damage Multiplier
 
-A lightweight **Bloons TD 6** mod that lets you increase the damage dealt to Bloons using an in-game multiplier.
+A Bloons TD 6 mod that allows you to customize your damage multiplier directly in-game.
 
 ## Features
 
-- **Quick access:** press `Right Ctrl` during a game to open the multiplier popup.
-- **Wide range:** set a multiplier from `x1` to `x999,999`.
-- **Live damage modification:** the mod multiplies positive Bloon damage values through a BTD Mod Helper damage hook.
-- **Automatic reset:** the multiplier returns to `x1` when the game's objects are reset.
+- **Custom Damage Multiplier** – increase your damage with a configurable multiplier.
+- **Quick Access** – press `Right Ctrl` to open the multiplier settings.
+- **Wide Range** – choose any multiplier from `x1` to `x999,999`.
+- **In-Game Configuration** – change the multiplier without restarting the game.
+- **Automatic Reset** – the multiplier returns to `x1` when game objects are reset.
+
+## Controls
+
+| Key | Action |
+|---|---|
+| `Right Ctrl` | Open Damage Multiplier settings |
 
 ## Installation
 
-### Requirements
+1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader).
+2. Install [BTD Mod Helper](https://github.com/gurrenm3/BTD-Mod-Helper).
+3. Download `DamageMultiplier.dll` from the [Releases](../../releases) section.
+4. Place the DLL inside your Bloons TD 6 `Mods` folder.
+5. Launch the game.
 
-- Bloons TD 6
-- [MelonLoader](https://github.com/LavaGang/MelonLoader)
-- [BTD Mod Helper](https://github.com/gurrenm3/BTD-Mod-Helper), including its required dependencies
-
-### Install the mod
-
-1. Download **DamageMultiplier.dll** from the [latest release](https://github.com/Kamil2371/DamageMultiplier/releases/latest).
-2. Open your Bloons TD 6 installation folder.
-3. Put `DamageMultiplier.dll` into the `Mods` folder.
-4. Launch the game.
-
-## How to use
+## How to Use
 
 1. Start a game in Bloons TD 6.
-2. Press **Right Ctrl**.
-3. Enter the damage multiplier you want.
-4. Confirm the value in the popup.
+2. Press `Right Ctrl`.
+3. Enter your desired multiplier (1–999,999).
+4. Confirm the value.
 
-The chosen value is held for the current game session. It resets to **x1** when game objects are reset.
+The selected multiplier applies during gameplay. It resets to `x1` when the game objects are reset.
 
-## Source code
+## Requirements
 
-The C# project is included in the `Source/` directory.
+- Bloons TD 6
+- MelonLoader
+- BTD Mod Helper
 
-The project targets **.NET 6.0** and imports `btd6.targets` from the parent directory. That build target and the BTD6/BTD Mod Helper development dependencies are not bundled in this repository, so a configured BTD Mod Helper development environment is required to build the project.
+## Version
+
+**1.0.0**
 
 ## Disclaimer
 
-This is an unofficial fan-made mod. It is not affiliated with, endorsed by, or supported by Ninja Kiwi.
+This is an unofficial fan-made modification. It is not affiliated with, endorsed by, or supported by Ninja Kiwi.
